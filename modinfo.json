@@ -1,0 +1,10 @@
+{
+  "Name": "Sem Dano de Altura",
+  "Version": "1.0.0",
+  "ApiVersion": "1.9.3",
+  "ScVersion": "2.4.0.0",
+  "Description": "Remove o dano por subir alto demais.",
+  "Author": "Eu",
+  "PackageName": "eu.semdanoaltura",
+  "Dependencies": {}
+}
