@@ -1,0 +1,20 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>SemDanoAltura</AssemblyName>
+    <LangVersion>preview</LangVersion>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="SurvivalcraftAPI.Survivalcraft" Version="1.9.3.1" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Update="modinfo.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+  <Target Name="Empacotar" AfterTargets="Build">
+    <ZipDirectory SourceDirectory="$(TargetDir)" DestinationFile="$(MSBuildProjectDirectory)/SemDanoAltura.scmod" Overwrite="true" />
+  </Target>
+</Project>
